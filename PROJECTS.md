@@ -4,6 +4,7 @@ Choose a question first; the linked README introduces the work before its techni
 
 | Project | Question and my work | Evidence to inspect |
 |---|---|---|
+| [Bitcoin prediction markets](https://github.com/Fakhruddin12/polymarket-btc-settlement) | Rebuild one-second order books, forecast five-minute Bitcoin settlements and replay orders with fees and latency. | [Development and confirmation results](https://github.com/Fakhruddin12/polymarket-btc-settlement#results), trade-level P&L attribution and replay notebook. |
 | [BTC/ETH spot–futures carry](https://github.com/Fakhruddin12/btc-funding-carry) | Test whether futures premiums pay for execution, collateral and cash opportunity cost. | 44-contract backtest, cost/risk accounting, input hashes and 31 tests. |
 | [Option-price / Dupire calibration](https://github.com/Fakhruddin12/operator-regularized-dupire) | Fit a volatility surface from sparse prices and test location-dependent penalties. | 50-fold audit, pricing and known-truth recovery checks, including failures. |
 | [Volatility across market states](https://github.com/Fakhruddin12/hmm-regime-volatility-forecasting) | Build hidden-state inference from scratch and compare next-five-day volatility forecasts. | Causal state filtering, chronological labels and non-overlapping test controls. |
@@ -17,7 +18,7 @@ Choose a question first; the linked README introduces the work before its techni
 
 ## Suggested routes
 
-**Quantitative research:** carry trading → option-price calibration → volatility forecasting → Bayesian river models.  
+**Quantitative research:** Bitcoin prediction markets → carry trading → option-price calibration → volatility forecasting → Bayesian river models.  
 **Data science:** credit risk → electricity demand → auction prices → Bayesian river models.  
 **Statistics:** Bayesian river models → statistical coursework → simulation.
 
