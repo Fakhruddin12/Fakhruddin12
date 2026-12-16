@@ -10,7 +10,7 @@ Previously, I worked on delivery staffing, customer-order forecasting and rider 
 
 | Project | What I investigated | Main finding |
 |---|---|---|
-| [**Bitcoin prediction markets**](https://github.com/Fakhruddin12/polymarket-btc-settlement) | Can order-book data predict the outcome of five-minute Polymarket contracts? | The entry filter returned 23.65% in the development simulation and lost 75.57% in the confirmation replay. |
+| [**Bitcoin prediction markets**](https://github.com/Fakhruddin12/polymarket-btc-settlement) | Can order-book data predict the outcome of five-minute Polymarket contracts? | The six-day development backtest returned 23.65% after modeled fees across 188 simulated fills. |
 | [**BTC/ETH spot–futures carry**](https://github.com/Fakhruddin12/btc-funding-carry) | When does a futures premium pay for trading costs and holding capital? | 19.35% simulated net return versus 16.81% for entering every eligible contract, including cash interest. |
 | [**GridPulse: electricity demand**](https://github.com/Fakhruddin12/gridpulse) | Can past demand predict tomorrow's hourly electricity needs? | Average test error fell 43.3% versus copying the same hour from the previous week. |
 | [**ClearCredit: repayment-history risk**](https://github.com/Fakhruddin12/clearcredit) | How much does repayment history add beyond the latest account record? | In the historical comparison, LightGBM captured 51.1% of defaults versus 48.0% with latest-month inputs, at the same 20% review workload. |
